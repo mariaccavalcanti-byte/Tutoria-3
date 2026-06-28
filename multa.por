@@ -9,10 +9,10 @@ programa
 		inteiro diasAtraso = 0
 		real valorMulta = 0.0
 
-		// Estrutura de repetição (Etapa 3 - Exigência 4)
+		
 		enquanto (opcao != 4)
 		{
-			// Menu com 4 opções (Etapa 3 - Exigência 7)
+			
 			escreva("\n====================================\n")
 			escreva("     SISTEMA DA BIBLIOTECA ESCOLAR    \n")
 			escreva("====================================\n")
@@ -28,8 +28,7 @@ programa
 			escolha (opcao)
 			{
 				caso 1:
-					// Estrutura condicional (Etapa 3 - Exigência 3)
-					// Operador relacional == (Etapa 3 - Exigência 2)
+					
 					se (livroEmprestado == verdadeiro)
 					{
 						escreva("Alerta: O livro '", nomeLivro, "' já está emprestado no momento!\n")
@@ -54,7 +53,7 @@ programa
 						escreva("Quantos dias de atraso na devolução? (Digite 0 se não atrasou): ")
 						leia(diasAtraso)
 
-						// Operador relacional > e Estrutura condicional
+						
 						se (diasAtraso > 0)
 						{
 							// Cálculo matemático e Operadores aritméticos (Etapa 3 - Exigência 6 e 2)
